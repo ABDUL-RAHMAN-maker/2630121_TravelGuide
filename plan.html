@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trip Planner - Badshahi Mosque Guide</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+  <header>
+    <h1 id="site-title">Explore Pakistan: Badshahi Mosque</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="visit.html">Visitor Info</a></li>
+        <li><a href="plan.html">Trip Planner</a></li>
+        <li><a href="https://unesco.org" target="_blank" rel="noopener">UNESCO Heritage (External)</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div class="container">
+    <main>
+      <h2>Plan Your Trip</h2>
+      <p>Fill out the form below to receive a custom guided visit plan for Badshahi Mosque.</p>
+
+      <!-- Change method="get" to method="post" AFTER copying the URL bar text for your report! -->
+      <form action="plan.html" method="get">
+        
+        <fieldset>
+          <legend>Traveller Details</legend>
+
+          <label for="fullname">Full name:</label>
+          <input type="text" id="fullname" name="fullname" placeholder="e.g. Ayesha Khan" required autofocus>
+
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required>
+
+          <label for="mobile">Mobile number:</label>
+          <input type="tel" id="mobile" name="mobile" pattern="03[0-9]{9}" title="11 digits starting with 03 (e.g. 03001234567)" required>
+
+          <label for="city">Departure city:</label>
+          <input type="text" id="city" name="city" list="cities-list">
+          <datalist id="cities-list">
+            <option value="Islamabad">
+            <option value="Karachi">
+            <option value="Faisalabad">
+            <option value="Multan">
+            <option value="Rawalpindi">
+          </datalist>
+
+          <label for="travellers">Travellers:</label>
+          <input type="number" id="travellers" name="travellers" min="1" max="12" value="1">
+        </fieldset>
+
+        <fieldset>
+          <legend>Trip Preferences</legend>
+
+          <label for="arrival-date">Arrival date:</label>
+          <input type="date" id="arrival-date" name="arrival_date" min="2026-12-09" required>
+
+          <label for="arrival-time">Arrival time:</label>
+          <input type="time" id="arrival-time" name="arrival_time">
+
+          <p><strong>Trip type:</strong></p>
+          <label for="solo"><input type="radio" id="solo" name="trip_type" value="solo" checked> Solo</label>
+          <label for="family"><input type="radio" id="family" name="trip_type" value="family"> Family</label>
+          <label for="friends"><input type="radio" id="friends" name="trip_type" value="friends"> Friends</label>
+
+          <label for="transport">Transport:</label>
+          <select id="transport" name="transport">
+            <optgroup label="By road">
+              <option value="car" selected>Private Car</option>
+              <option value="bus">Intercity Bus</option>
+            </optgroup>
+            <optgroup label="By air or rail">
+              <option value="train">Pakistan Railways</option>
+              <option value="flight">Domestic Flight</option>
+            </optgroup>
+          </select>
+
+          <p><strong>Activities:</strong></p>
+          <label for="act-photo"><input type="checkbox" id="act-photo" name="activities" value="photography"> Photography</label>
+          <label for="act-food"><input type="checkbox" id="act-food" name="activities" value="food_tour"> Food Street Dinner</label>
+          <label for="act-history"><input type="checkbox" id="act-history" name="activities" value="history_walk"> Heritage Walk</label>
+          <label for="act-museum"><input type="checkbox" id="act-museum" name="activities" value="museum"> Relic Museum</label>
+
+          <label for="budget">Budget per person (PKR 5,000 – 100,000):</label>
+          <input type="range" id="budget" name="budget" min="5000" max="100000" step="5000" value="30000">
+
+          <label for="requests">Special requests:</label>
+          <textarea id="requests" name="requests" rows="4" cols="40" maxlength="250"></textarea>
+
+          <label for="agree">
+            <input type="checkbox" id="agree" name="agree" required> I agree to be contacted
+          </label>
+        </fieldset>
+
+        <button type="submit">Send Plan</button>
+        <button type="reset">Clear</button>
+      </form>
+    </main>
+
+    <aside>
+      <h2>Booking Help</h2>
+      <dl>
+        <dt>Response Time</dt>
+        <dd>Within 24 hours</dd>
+        <dt>Custom Tours</dt>
+        <dd>Available for groups of 5+</dd>
+        <dt>Payment</dt>
+        <dd>Pay on arrival at gate</dd>
+        <dt>Cancellation</dt>
+        <dd>Free up to 1 day before</dd>
+        <dt>Helpline</dt>
+        <dd>042-111-222-333</dd>
+      </dl>
+    </aside>
+  </div>
+
+  <footer>
+    <address>
+      Contact Explore Pakistan: <a href="mailto:info@https://example.com">info@https://example.com</a>
+    </address>
+    <p>Image Credits: Photos sourced from Unsplash and Pixabay.</p>
+    <p>&copy; 2026 Explore Pakistan. <a href="#top">Back to top</a></p>
+  </footer>
+
+</body>
+</html>
